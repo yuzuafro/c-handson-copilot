@@ -1,0 +1,37 @@
+# Python virtual environments (if used by helper scripts)
+.venv/
+venv/
+
+# Build directories
+build/
+build_answers/
+
+# C/C++ compilation outputs
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Coverage / profiling artifacts
+*.gcno
+*.gcda
+*.gcov
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Editor / IDE files
+.idea/
+*.swp
+*.swo
